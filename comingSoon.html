@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link rel="icon" type="image/svg+xml" href="./assets/images/favIcon.png" />
+    <title>KLOO - Coming Soon</title>
+
+    <link href="./assets/css/style.css" rel="stylesheet" />
+
+    <style>
+      @keyframes fade-up {
+        0% { opacity: 0; transform: translateY(20px); }
+        100% { opacity: 1; transform: translateY(0); }
+      }
+      .animate-fade-up {
+        animation: fade-up 1s ease forwards;
+      }
+    </style>
+  </head>
+
+  <body class="bg-gray-100 font-sans">
+    <section class="w-full py-24 min-h-screen flex items-center justify-center">
+      <div class="max-w-4xl mx-auto text-center px-6 animate-fade-up">
+
+        <!-- Heading -->
+        <h1 class="text-4xl sm:text-5xl font-bold text-gray-900 mb-6">
+          Coming Soon on iOS
+        </h1>
+
+        <!-- Subtext -->
+        <p class="text-lg sm:text-xl text-gray-600 max-w-2xl mx-auto mb-12">
+          The official KLOO mobile app is launching soon on the Apple App Store.
+        </p>
+
+        <!-- App Store Button Only -->
+        <div class="flex items-center justify-center">
+          <div
+            class="flex items-center gap-3 bg-white px-7 py-3 rounded-2xl shadow-md border hover:shadow-xl transition duration-300 transform hover:scale-105"
+          >
+            <img src="./assets/images/app-store.png" class="h-8" alt="App Store" />
+            <div class="text-left">
+              <p class="text-sm text-gray-400 leading-tight">Available soon on</p>
+              <p class="text-base font-semibold text-gray-900 leading-tight">
+                App Store
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Footer -->
+        <p class="text-sm text-gray-600 dark:text-gray-400 mt-10">
+          ©
+          <a href="https://www.suchitwamission.org/" target="_blank"
+            ><b>Suchitwa Mission, Govt. of Kerala</b></a
+          ><br />
+          Designed & Developed by
+          <a href="https://www.frugalscientific.com/" target="_blank"
+            ><b>Frugal Scientific Pvt. Ltd.</b></a
+          >
+        </p>
+
+      </div>
+    </section>
+  </body>
+</html>
